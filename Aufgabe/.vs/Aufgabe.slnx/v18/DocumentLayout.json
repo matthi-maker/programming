@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Temp\\programming\\Aufgabe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A79C0798-87DB-46B7-A58B-33DB193A768C}|Aufgabe\\Aufgabe.csproj|c:\\temp\\programming\\aufgabe\\aufgabe\\components\\pages\\matthiasreist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A79C0798-87DB-46B7-A58B-33DB193A768C}|Aufgabe\\Aufgabe.csproj|solutionrelative:aufgabe\\components\\pages\\matthiasreist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79C0798-87DB-46B7-A58B-33DB193A768C}|Aufgabe\\Aufgabe.csproj|c:\\temp\\programming\\aufgabe\\aufgabe\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A79C0798-87DB-46B7-A58B-33DB193A768C}|Aufgabe\\Aufgabe.csproj|solutionrelative:aufgabe\\components\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Temp\\programming\\Aufgabe\\Aufgabe\\Components\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "Aufgabe\\Components\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Temp\\programming\\Aufgabe\\Aufgabe\\Components\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "Aufgabe\\Components\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAABiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T21:22:24.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MatthiasReist.razor",
+              "DocumentMoniker": "C:\\Temp\\programming\\Aufgabe\\Aufgabe\\Components\\Pages\\MatthiasReist.razor",
+              "RelativeDocumentMoniker": "Aufgabe\\Components\\Pages\\MatthiasReist.razor",
+              "ToolTip": "C:\\Temp\\programming\\Aufgabe\\Aufgabe\\Components\\Pages\\MatthiasReist.razor",
+              "RelativeToolTip": "Aufgabe\\Components\\Pages\\MatthiasReist.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-22T21:21:56.582Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
